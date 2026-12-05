@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+
+# Katta hajmdagi ma'lumotlar va arxivlar
+weedcrop-dataset/
+/tmp/
+*.zip
+
+# Muhit va sozlamalar
+.env
+kaggle.json
